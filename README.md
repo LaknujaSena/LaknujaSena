@@ -6,7 +6,7 @@ Mechanical Engineering undergraduate at the **University of Peradeniya**, Sri La
 
 - 🏎️ **Formula Student:** transmission and braking systems at **Optimum Racing**, the University of Peradeniya Formula Student team
 - 🏆 **Parabots 2024** winner
-- 🔧 Currently building an autonomous suspension crawler and restoring a 1993 BMW E36
+- 🔧 Currently building an automated egg sorting system and an autonomous suspension crawler, and restoring a 1993 BMW E36
 - 🎯 Interested in vehicle dynamics, control systems and automation
 
 ---
@@ -40,6 +40,7 @@ Mechanical Engineering undergraduate at the **University of Peradeniya**, Sri La
 | Project | What it is | Tech |
 |---|---|---|
 | **Optimum Racing: transmission & braking** | Formula Student race car subsystems | SolidWorks, ANSYS, MATLAB |
+| **Egg sorting system** | Automated egg sorter that uses camera vision to inspect candled eggs, with PLC control (in progress) | PLC, computer vision |
 | **[Project E36](https://github.com/LaknujaSena/Project-E36-Restoration-Log)** | Engineering log of a 1993 BMW E36 restoration: diagnostics, cooling rebuild, planned ESP32 cabin electronics | Automotive systems, ESP32 |
 | **[Autonomous RC vehicle](https://github.com/LaknujaSena/Rc-automated-model-vehical)** | Self-driving RC model car, documented week by week | Embedded, sensors, control |
 | **Autonomous suspension crawler** | Autonomous crawler robot with a suspension chassis (in progress) | Robotics, mechanical design |
