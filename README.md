@@ -1,52 +1,54 @@
-# Hi there, I'm Laknuja 
+# Hi, I'm Laknuja 👋
 
-I am an Engineering Student focusing on **Mechatronics, Robotics, and Embedded Systems**. I love bridging the gap between mechanical design, electronics, and software to build functional, automated solutions for real-world problems.
+Mechanical Engineering undergraduate at the **University of Peradeniya**, Sri Lanka. I build things where mechanical design meets electronics and code: race-car subsystems, robots and ESP32 devices that solve real problems.
 
-- I’m currently working on developing custom embedded devices and robotics projects.
-- I’m deeply interested in Automobiles, control systems, and automation.
-- Fun fact: I enjoy getting my hands dirty with DIY projects, mechanical troubleshooting, and building things from scratch.
-
----
-
-## My Technical Toolkit
-
-### Firmware & Software
-- **Languages:** C, C++, Python, MATLAB
-- **Platforms/OS:** Arduino IDE, ESP-IDF
-- **Version Control:** Git, GitHub
-
-### Hardware & Embedded Systems
-- **Microcontrollers:** ESP32, STM32, Arduino, Raspberry Pi
-- **Peripherals/Protocols:** I2C, SPI, UART, ADC, PWM, Motor Drivers (H-Bridge, Stepper drivers)
-- **Actuators & Sensors:** DC Motors, Stepper Motors, Ultrasonic/IR Sensors, IMUs
-
-### Design & Simulation
-- **Mechanical CAD:** SolidWorks / Autodesk Fusion 360 (3D Printing, Mechanical Assembly)
-- **Electronics:** Proteus / KiCad (Circuit Simulation, Schematic Design)
-- **Analysis:** MATLAB & Simulink
+- 🏎️ **Formula Student:** transmission and braking systems at **Optimum Racing**, the University of Peradeniya Formula Student team
+- 🏆 **Parabots 2024** winner
+- 🔧 Currently building an autonomous suspension crawler and restoring a 1993 BMW E36
+- 🎯 Interested in vehicle dynamics, control systems and automation
 
 ---
 
-## Featured Projects
+## 🛠️ Toolkit
 
-### [Handheld Electric Dishwasher](LINK_TO_REPO)
-An automated, handheld kitchen appliance powered by an **ESP32** microcontroller and a **GA370 series motor**, utilizing a **7.4V (2S)** power system. Designed with custom **PETG 3D-printed** mechanical components and optimized firmware for efficient torque and battery management.
-* *Tech used: C++, ESP32, 3D Design/PETG Printing, Power Electronics*
+![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=flat&logo=dassaultsystemes&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-F58220?style=flat&logo=autodesk&logoColor=white)
+![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat&logo=ansys&logoColor=black)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white)
 
-### [Autonomous Mobile Systems / Robotics](LINK_TO_REPO)
-Developed various autonomous systems, including a high-precision line-following robot using robust sensor arrays and tuned control loops, as well as exploring automated navigation systems using SBC platforms.
-* *Tech used: Arduino, Python, Sensor Integration, Control Algorithms*
+| Area | Tools |
+|---|---|
+| **Mechanical design & analysis** | SolidWorks, Fusion 360, ANSYS, MATLAB & Simulink, 3D printing (PETG) |
+| **Embedded & firmware** | C, C++, Python, Arduino IDE, ESP-IDF, MQTT |
+| **Hardware** | ESP32, STM32, Arduino, Raspberry Pi, I2C/SPI/UART, PWM, H-bridge and stepper drivers, IMUs, ultrasonic/IR sensors |
+| **Electronics design** | KiCad, Proteus |
 
 ---
 
-## GitHub Stats
+## 🚀 Projects
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)
+| Project | What it is | Tech |
+|---|---|---|
+| **Optimum Racing: transmission & braking** | Formula Student race car subsystems | SolidWorks, ANSYS, MATLAB |
+| **[Project E36](https://github.com/LaknujaSena/Project-E36-Restoration-Log)** | Engineering log of a 1993 BMW E36 restoration: diagnostics, cooling rebuild, planned ESP32 cabin electronics | Automotive systems, ESP32 |
+| **[Autonomous RC vehicle](https://github.com/LaknujaSena/Rc-automated-model-vehical)** | Self-driving RC model car, documented week by week | Embedded, sensors, control |
+| **Autonomous suspension crawler** | Autonomous crawler robot with a suspension chassis (in progress) | Robotics, mechanical design |
+| **Autonomous lawnmower** | EngEx 2024 exhibition project | ESP32, sensors, motor control |
+| **ESP32 smart home** | EngEx 2024 home automation system | ESP32, IoT |
+| **Handheld electric dishwasher** | Cordless scrubber with a GA370 motor on a 7.4 V (2S) pack and PETG printed parts | C++, ESP32, power electronics |
+| **Line-following robot** | High-precision line follower with a tuned control loop | Arduino, control algorithms |
 
 ---
 
-## Connect with Me
+## 📫 Connect
 
-- 💼 **LinkedIn:** [linkedin.com/Laknuja Senaratne](https://www.linkedin.com/in/laknuja-senaratne-b831b8283/)
-- 📧 **Email:** [laknujasenaratne12@gmail.com]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laknuja-senaratne-b831b8283/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:laknujasenaratne12@gmail.com)
