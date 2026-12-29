@@ -1,5 +1,7 @@
 # Hi, I'm Laknuja 👋
 
+<a href="https://github.com/LaknujaSena"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E7352C&width=600&lines=Mechanical+Engineering+%40+University+of+Peradeniya;Formula+Student%3A+brakes+%26+transmission;ESP32+%C2%B7+Robotics+%C2%B7+Automation" alt="Typing animation: Mechanical Engineering at University of Peradeniya, Formula Student brakes and transmission, ESP32, robotics, automation" /></a>
+
 Mechanical Engineering undergraduate at the **University of Peradeniya**, Sri Lanka. I build things where mechanical design meets electronics and code: race-car subsystems, robots and ESP32 devices that solve real problems.
 
 - 🏎️ **Formula Student:** transmission and braking systems at **Optimum Racing**, the University of Peradeniya Formula Student team
